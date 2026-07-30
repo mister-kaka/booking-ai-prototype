@@ -350,9 +350,6 @@ body {
     cursor: not-allowed;
 }
 
-/* ==========================================
-   Адаптив для мобильных устройств (до 560px)
-   ========================================== */
 @media (max-width: 560px) {
     body {
         padding: 0;
@@ -391,6 +388,11 @@ body {
         padding: 10px 14px;
     }
 
+    .message.assistant a {
+        color: var(--color-accent);
+        text-decoration: underline;
+    }
+
     .chat-form {
         flex-direction: row;
         align-items: flex-end;
@@ -398,7 +400,7 @@ body {
     }
 
     .chat-form textarea {
-        font-size: 16px; /* Предотвращает зум на iOS */
+        font-size: 16px;
         padding: 10px 14px;
     }
 
