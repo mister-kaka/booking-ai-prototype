@@ -20,9 +20,9 @@
         messageInput.disabled = state;
 
         if (state) {
-            sendButton.textContent = 'Отправка...';
+            sendButton.textContent = 'Загрузка...';
         } else {
-            sendButton.textContent = 'Отправить';
+            sendButton.textContent = 'Получить ответ ИИ';
             messageInput.focus();
         }
     }
