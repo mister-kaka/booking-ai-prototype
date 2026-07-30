@@ -34,7 +34,13 @@
     function addMessage(role, text) {
         var div = document.createElement('div');
         div.classList.add('message', role);
-        div.textContent = text;
+
+        var linkedText = text.replace(
+            /(https?:\/\/[^\s]+)/g,
+            '<a href="$1" target="_blank" rel="noopener noreferrer">$1</a>'
+        );
+        div.innerHTML = linkedText;
+
         chat.appendChild(div);
         scrollToBottom();
     }

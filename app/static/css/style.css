@@ -246,6 +246,15 @@ body {
     border-bottom-left-radius: var(--radius-sm);
 }
 
+.message.assistant a {
+    color: var(--color-accent);
+    text-decoration: underline;
+}
+
+.message.assistant a:hover {
+    color: var(--color-accent-hover);
+}
+
 .message.error {
     align-self: center;
     background-color: transparent;
